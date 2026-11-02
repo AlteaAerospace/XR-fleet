@@ -1,0 +1,84 @@
+# XR Vessels 3.0 License
+
+XR Vessel add-ons for OpenOrbiter Space Flight Simulator
+
+Copyright (c) 2006-2026 Douglas Beachy. All rights reserved.
+
+You may download the XR vessels from alteaaerospace.com and use them free of
+charge, for personal, non-commercial use with OpenOrbiter.
+
+Without my prior written permission, you may not:
+
+- redistribute, rehost, mirror, or upload these files, in whole or in part.
+  Link to alteaaerospace.com instead;
+- sell them, charge for them, or include them in any package, bundle, or
+  collection;
+- modify, decompile, or reuse any part of them (code, meshes, textures, panel
+  art, sounds, voice callouts, or documentation) in other work.
+
+You may create and share scenarios, custom skins made with the XR paint kits,
+and XR payload modules, as long as they don't include any of the XR vessel
+files themselves.
+
+The mesh converters, Obj2Msh and Msh2Obj, are covered by this license like the
+rest of the XR vessels. You may use them on any meshes, and you fully own the
+meshes you create or modify with them: you may use, share, and sell those
+meshes however you like, including in your own add-ons. You may not include
+the converters themselves in your add-ons; link to alteaaerospace.com instead.
+
+XRMMU, the XR crew and EVA system, is part of the XR vessels and covered by
+this license. You may use it with any Orbiter vessel that supports it, not
+only the XR vessels. XRMMU's own license file (`Doc\XRMMU\LICENSE.md`) says what
+other add-on authors may do with its API.
+
+The XRMMU astronaut suits are based on Female Space Suit
+(https://www.cgtrader.com/3d-models/character/woman/female-space-suit) and Male
+Space Suit (https://www.cgtrader.com/3d-models/character/sci-fi-character/male-space-suit)
+by dyasharuku, purchased on CGTrader and used under their CGTrader Royalty Free
+licenses. Their license permits this reuse only if the suits are encrypted on
+disk, so the suit meshes and textures ship encrypted. You may not extract,
+decrypt, copy, or convert them for any use outside XRMMU; to use these models
+in your own work, buy your own license from the artist.
+
+Third-party parts keep their own licenses: portions based on Orbiter's
+DeltaGlider sample and adapted portions of Orbiter's SolarPlant class (MIT;
+see `Doc\XRSolarPlant\NOTICE.txt`), and the XR2 Ravenstar meshes and textures
+(Copyright Steve Tyler, used with permission). The XRVesselCtrl header
+(XRVesselCtrl.h), which lets other add-ons control XR vessels, and the
+XRVesselCtrlDemo sample source that ships with it are licensed under the MIT
+license stated in XRVesselCtrl.h. The Dear ImGui library included with the
+demo keeps its own MIT license. The XRMMU API headers, sample vessel source,
+and test link client are licensed under the MIT license stated in each file.
+These install in Orbitersdk\XR-SDK, each folder with its own license file, for
+other add-ons to build against and ship.
+
+XRD3D9Client, the graphics client included in this download, is not covered by
+this license. It keeps its own license, the GNU Lesser General Public License
+version 3, in Doc\XRD3D9Client. The restriction above does not prohibit
+modification of LGPL-covered components or reverse-engineering of the XR
+software to debug modifications to those components, as permitted by their
+licenses.
+
+The XR vessels call XRD3D9Client's D3D9 camera interface at run time for
+custom-camera integration when that graphics client is selected. They contain
+none of its code.
+
+The complete source matching the included client version is
+XRD3D9Client-<version>-source.zip:
+
+- In a beta release, it is in Modules\Plugin, beside the client's DLL.
+- In a public release, it is on the XRD3D9Client source downloads page,
+  https://www.alteaaerospace.com/xrd3d9client-source/, which keeps every
+  version. The release notes and the XR Flight Operations Manual link to it.
+
+The guided Earth-to-Moon transfer numerics used by the XR vessel autopilot
+include source and headers from Tudat (BSD 3-Clause), Eigen (MPL 2.0), Boost
+(Boost Software License 1.0), and cereal (BSD 3-Clause). Their copyright
+notices and complete license terms are reproduced in the XR Vessels package's
+`Doc\Guided Transfer Numerics Third-Party Notices.txt`. These components retain
+their own licenses; they are not covered by the XR Vessels 3.0 License.
+
+The source code of the XR vessels is closed and private. Access to it grants
+no rights beyond those above.
+
+The XR vessels are provided as is, with no warranty of any kind.
