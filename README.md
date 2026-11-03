@@ -8,8 +8,9 @@ They are free for personal, non-commercial use.
 This is where you get help with them. The XR vessels are closed source, so
 this repository holds no source code or downloads.
 
-- **Download:** at [alteaaerospace.com](https://www.alteaaerospace.com).
-- **Questions and bug reports:** open an [issue](../../issues).
+- **Website and downloads:** [alteaaerospace.com](https://www.alteaaerospace.com).
+- **Bug reports:** open an [issue](../../issues).
+- **Questions and general talk:** [Discussions](../../discussions).
 
 ## Installing
 
@@ -91,7 +92,7 @@ Then open an [issue](../../issues), one bug per issue, with:
   GitHub won't take it as it is.
 - A screenshot if it shows the problem. Paste or drag it straight in.
 
-Opening an issue takes a free GitHub account.
+Opening an issue or posting in Discussions takes a free GitHub account.
 
 ## License
 
