@@ -1,4 +1,4 @@
-# XR Vessels for Orbiter
+# XR Fleet for Orbiter
 
 The XR vessels are a fleet of highly detailed spacecraft for the
 [Orbiter](https://github.com/orbitersim/orbiter) space flight simulator: the
